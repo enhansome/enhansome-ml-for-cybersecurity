@@ -369,7 +369,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:04:58.337Z",
+    "last_updated": "2026-11-29T11:12:41.606Z",
     "original_repository_info": {
       "archived": false,
       "description": " :octocat: Machine Learning for Cyber Security",
@@ -381,7 +381,7 @@
       "open_issues": 31,
       "owner": "jivoi",
       "repo": "awesome-ml-for-cybersecurity",
-      "stars": 9590,
+      "stars": 9593,
       "topics": [
         "awesome-list",
         "cyber-security",
