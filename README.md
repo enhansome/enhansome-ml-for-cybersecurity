@@ -20,7 +20,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add tools or resour
 
 ## [↑](#table-of-contents) Datasets
 
-* [Web Attack Payloads](https://github.com/foospidy/payloads) ⭐ 4,011 | 🐛 4 | 🌐 Shell | 📅 2023-05-15
+* [Web Attack Payloads](https://github.com/foospidy/payloads) ⭐ 4,013 | 🐛 4 | 🌐 Shell | 📅 2023-05-15
 * [EMBER](https://github.com/endgameinc/ember) ⚠️ Archived
 * [WAF Malicious Queries Data Sets](https://github.com/faizann24/Fwaf-Machine-Learning-driven-Web-Application-Firewall) ⭐ 434 | 🐛 5 | 🌐 Python | 📅 2017-05-15
 * [Malware Training Data Sets](https://github.com/marcoramilli/MalwareTrainingSets) ⭐ 248 | 🐛 2 | 🌐 Python | 📅 2021-01-03
@@ -158,7 +158,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add tools or resour
 
 ## [↑](#table-of-contents) Tutorials
 
-* [WebShells Detection by Machine Learning](https://github.com/lcatro/WebShell-Detect-By-Machine-Learning) ⭐ 128 | 🐛 1 | 🌐 Python | 📅 2017-10-26
+* [WebShells Detection by Machine Learning](https://github.com/lcatro/WebShell-Detect-By-Machine-Learning) ⭐ 127 | 🐛 1 | 🌐 Python | 📅 2017-10-26
 * [Machine Learning based Password Strength Classification](http://web.archive.org/web/20170606022743/http://fsecurify.com/machine-learning-based-password-strength-checking/)
 * [Using Machine Learning to Classify Packet Captures](https://medium.com/@siddharthsatpathy.ss/introducing-flowmeter-97e0507862b6)
 * [Using Machine Learning to Detect Malicious URLs](http://web.archive.org/web/20170514093208/http://fsecurify.com/using-machine-learning-detect-malicious-urls/)
@@ -195,7 +195,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add tools or resour
 ## [↑](#table-of-contents) Miscellaneous
 
 * [Source code about machine learning and security](https://github.com/13o-bbr-bbq/machine_learning_security) ⭐ 2,094 | 🐛 112 | 🌐 Python | 📅 2026-05-07
-* [Convolutional neural network for analyzing pentest screenshots](https://github.com/BishopFox/eyeballer) ⭐ 1,304 | 🐛 9 | 🌐 Python | 📅 2026-03-08
+* [Convolutional neural network for analyzing pentest screenshots](https://github.com/BishopFox/eyeballer) ⭐ 1,305 | 🐛 9 | 🌐 Python | 📅 2026-03-08
 * [Machine learning tool for classification of packets by looking at packet headers](https://github.com/deepfence/FlowMeter) ⚠️ Archived
 * [StringSifter - a machine learning tool that ranks strings based on their relevance for malware analysis](https://github.com/fireeye/stringsifter) ⭐ 767 | 🐛 12 | 🌐 Python | 📅 2026-07-24
 * [Source code for Mastering Machine Learning for Penetration Testing](https://github.com/PacktPublishing/Mastering-Machine-Learning-for-Penetration-Testing) ⭐ 372 | 🐛 2 | 🌐 Python | 📅 2023-01-30
@@ -211,4 +211,4 @@ This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 Inter
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
