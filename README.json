@@ -93,7 +93,7 @@
             "open_issues": 2,
             "owner": "marcoramilli",
             "repo": "MalwareTrainingSets",
-            "stars": 248,
+            "stars": 249,
             "topics": [
               "machine-learning",
               "malware",
@@ -291,7 +291,7 @@
             "open_issues": 0,
             "owner": "deepfence",
             "repo": "FlowMeter",
-            "stars": 1195,
+            "stars": 1194,
             "topics": [
               "awesome",
               "data-science",
@@ -369,7 +369,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T20:06:52.005Z",
+    "last_updated": "2026-12-03T01:16:32.766Z",
     "original_repository_info": {
       "archived": false,
       "description": " :octocat: Machine Learning for Cyber Security",
@@ -381,7 +381,7 @@
       "open_issues": 31,
       "owner": "jivoi",
       "repo": "awesome-ml-for-cybersecurity",
-      "stars": 9594,
+      "stars": 9599,
       "topics": [
         "awesome-list",
         "cyber-security",
